@@ -76,3 +76,11 @@ table th {
 .delete-btn:hover {
     background-color: darkred;
 }
+footer{
+    position: fixed;
+    bottom: 0;
+    width: 100%;
+    padding: 15px;
+    background-color: #222;
+    color: rgb(128, 209, 205);
+}
